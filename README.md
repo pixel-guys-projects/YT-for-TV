@@ -13,7 +13,7 @@ Watch YouTube in its **Leanback TV interface** on your iPad. It's the same big-s
 - **On-screen remote**: a floating glass button opens a remote with a D-pad, OK, Back, Play/Pause (the icon and label switch with playback), and Home.
 - **Swipe navigation**: swipe to move around the interface. Swipe down during a video to go back.
 - **Liquid Glass UI**: every control uses interactive glass, with red accents on the main actions.
-- **Button sounds**: iPads have no Taptic Engine, so presses play a short click, a little different each time. iPhones use haptics. You can turn this off in Settings.
+- **Button suonds**: iPads have no Taptic Engine, so presses play a short click, a little different each time. iPhones use haptics. You can turn this off in Settings.
 - **Landscape only**: portrait shows a reminder until you rotate the device.
 - **Offline screen**: a friendly message appears when the connection drops, and the app reloads when it returns.
 - **Foldable iPhone support** (new in 2.1): Open, Laptop, or Tent mode. In Laptop mode the video sits on top and the remote below.
